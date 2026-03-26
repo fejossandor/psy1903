@@ -1,2 +1,2 @@
-# psy1903
+# Sándor Fejős 
 Course work for psy1903
